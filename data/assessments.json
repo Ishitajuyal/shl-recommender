@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Java Developer Assessment",
+    "skills": ["Java", "Coding", "Problem Solving"],
+    "duration": 25
+  },
+  {
+    "name": "Cognitive Ability Test",
+    "skills": ["Logical Reasoning", "Analytical Thinking"],
+    "duration": 20
+  },
+  {
+    "name": "Communication Assessment",
+    "skills": ["Communication", "Verbal Skills"],
+    "duration": 15
+  },
+  {
+    "name": "Personality Assessment",
+    "skills": ["Behaviour", "Teamwork"],
+    "duration": 10
+  },
+  {
+    "name": "Software Engineer Assessment",
+    "skills": ["Coding", "Data Structures", "Problem Solving"],
+    "duration": 30
+  }
+]
